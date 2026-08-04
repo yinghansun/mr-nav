@@ -1,0 +1,12 @@
+/mr-nav-env
+*__pycache__
+*egg-info
+/log
+/dataset/*
+!/dataset/example_data
+/record
+/.bak
+/.vscode
+/.git
+/bak
+/trajectories
